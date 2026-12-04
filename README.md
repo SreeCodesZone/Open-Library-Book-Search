@@ -30,6 +30,7 @@ Primarily, I wanted to further my knowledge of APIs and how Python can interact 
 
 <img width="841" height="380" alt="image" src="https://github.com/user-attachments/assets/51138bbf-8202-45a9-9b2a-6ba87eca25e8" />
 
+
 -Book Search with Fewer Results and No Publication Year
 
 <img width="845" height="200" alt="image" src="https://github.com/user-attachments/assets/9b170663-9b35-41ed-bc7f-00140c740ea8" />
