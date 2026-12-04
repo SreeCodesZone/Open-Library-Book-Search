@@ -47,6 +47,13 @@ Through this project, I explored:
 - Interactive interfaces using IPython Widgets
 - Basic error handling
 
+## Output
+<img width="841" height="380" alt="image" src="https://github.com/user-attachments/assets/51138bbf-8202-45a9-9b2a-6ba87eca25e8" />
+<img width="845" height="200" alt="image" src="https://github.com/user-attachments/assets/9b170663-9b35-41ed-bc7f-00140c740ea8" />
+
+
+
+
 ## API Used
 
 [Open Library Search API](https://openlibrary.org/dev/docs/api/search)
